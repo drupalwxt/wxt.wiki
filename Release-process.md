@@ -1,0 +1,89 @@
+## Review updated modules
+
+1. If necessary, tag [wxt_library](https://github.com/drupalwxt/wxt_library) and update [wxt](https://github.com/drupalwxt/wxt)'s `composer.json` file
+2. If necessary, tag [wxt_bootstrap](https://github.com/drupalwxt/wxt_bootstrap) and update [wxt](https://github.com/drupalwxt/wxt)'s `composer.json` file
+
+All projects must also be released on drupal.org.
+
+**NOTE: Note any required changes to `composer.json` file (specifically dev dependencies and repositories).**
+
+## Select version number
+
+WxT releases are numbered using a form of semantic versioning. More information can be found in https://github.com/drupalwxt/wxt/blob/8.x-2.x/VERSIONS.md.
+
+`MAJOR.FEATURE.SPRINT`
+
+In general, when preparing a release: increment the FEATURE when Drupal Core has a major release (ie. 8.5.x to 8.6.x) or Lightning's FEATURE number increments.
+
+Otherwise, increment the SPRINT number.
+
+### Drupal.org version
+
+Drupal.org does not currently support semantic versioning. Instead, the version number on drupal.org is `8.x-X.YZZ`, where:
+
+- `X = MAJOR`
+- `Y = FEATURE`
+- `ZZ = SPRINT` (two digits - add leading zero for < 10)
+
+## Update changelog
+
+Ensure the changelog is up to date for this release.
+
+## Verify
+
+- `git clone https://github.com/drupalwxt/wxt.git`
+- Confirm that it's using appropriate tags of [wxt_library](https://github.com/drupalwxt/wxt_library) + [wxt_bootstrap](https://github.com/drupalwxt/wxt_bootstrap) (`composer.json`)
+- `composer install`
+
+## Verify drupal.org makefiles
+
+**TODO: Documentation**
+
+## Check composer.json and Drupal.org makefiles
+
+- Push to github.com and drupal.org repositories
+- Ensure Travis CI build passes
+- Ensure Drupal.org build passes
+  - Check last updated date on https://www.drupal.org/project/wxt/releases/8.x-2.x-dev
+  - If after 30mins to 1hr it has not updated, check https://www.drupal.org/project/wxt/releases (you'll have to find the 8.x-2.x-dev version) for a red box which will describe any error(s)
+
+## Tag
+
+### GitHub.com
+
+- `git tag MAJOR.FEATURE.SPRINT`
+- `git push $GITHUB_REMOTE MAJOR.FEATURE.SPRINT`
+
+### Drupal.org
+
+- `git tag 8.x-X.YZZ` (see Versioning information above)
+- `git push $DRUPAL_REMOTE 8.x-X.YZZ`
+
+## Release
+
+### GitHub.com
+
+1. https://github.com/drupalwxt/wxt/releases/new
+2. Select the tag
+3. Enter the version number in the *release title*
+4. Copy the changelog entry for this release into the `release notes`
+
+### Drupal.org
+
+1. https://www.drupal.org/node/add/project-release/2619112
+2. Select the tag
+3. Enter the version number (the semantic version number, not the Drupal.org version number) into the *Short description*
+4. Copy/paste the following blurb into the release notes:
+   ```
+   <strong>CHANGELOG</strong>
+
+   See the <a href="https://github.com/drupalwxt/wxt/blob/8.x-2.x/CHANGELOG.md">changelog.md</a> file.
+   ```
+
+## Update site-wxt
+
+1. Commit your `composer.lock` file to https://github.com/drupalwxt/site-wxt
+
+## Update wxt-project
+
+1. Update `composer.json` in https://github.com/drupalwxt/wxt-project with the new wxt release
