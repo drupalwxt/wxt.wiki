@@ -3,7 +3,7 @@ A GitHub.com issue is to be created for each release and must contain (at minimu
 ```
 See the [full release documentation](https://github.com/drupalwxt/wxt/wiki/Release-process) for more detail.
 
-- [ ]  All related projects (wxt_library and wxt_bootstrap) tagged and released on GitHub.com and Drupal.org
+- [ ] All related projects (wxt_library and wxt_bootstrap) tagged and released on GitHub.com and Drupal.org
 - [ ] Version number selected
 - [ ] Changelog updated
 - [ ] composer.json + drupal.org makefiles updated
