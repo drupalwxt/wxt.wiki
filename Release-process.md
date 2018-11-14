@@ -1,3 +1,5 @@
+Each release will have an issue created on GitHub.com and contain the checklist available at https://github.com/drupalwxt/wxt/wiki/Release-process-(issue-template).
+
 ## Review updated modules
 
 1. If necessary, tag [wxt_library](https://github.com/drupalwxt/wxt_library) and update [wxt](https://github.com/drupalwxt/wxt)'s `composer.json` file
