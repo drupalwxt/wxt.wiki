@@ -39,7 +39,8 @@ Ensure the changelog is up to date for this release.
 
 ## Verify drupal.org makefiles
 
-**TODO: Documentation**
+1. Run `composer install` inside the WxT project (make files will be auto updated)
+2. Revert the libraries section to the previous format and update version numbers if necessary
 
 ## Check composer.json and Drupal.org makefiles
 
