@@ -9,6 +9,7 @@ See the [full release documentation](https://github.com/drupalwxt/wxt/wiki/Relea
 - [ ] composer.json + drupal.org makefiles updated
 - [ ] Travis CI and Drupal.org builds pass
 - [ ] Releases tagged and pushed to GitHub.com and Drupal.org
+- [ ] Tarball for GitHub.com generated
 - [ ] WxT released (https://github.com/drupalwxt/wxt/wiki/Release-process#release)
 - [ ] site-wxt updated
 - [ ] wxt-project updated
