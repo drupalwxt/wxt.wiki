@@ -71,6 +71,11 @@ Ensure the changelog is up to date for this release.
 3. Enter the version number in the *release title*
 4. Copy the changelog entry for this release into the `release notes`
 
+#### Generate tarball
+
+1. Run the `tarball.sh` script. It takes 1 parameter, which is the Drupal.org version number for the release
+2. Take the generated tarball and upload onto the Github.com release
+
 ### Drupal.org
 
 1. https://www.drupal.org/node/add/project-release/2619112
