@@ -95,3 +95,8 @@ Ensure the changelog is up to date for this release.
 ## Update wxt-project
 
 1. Update `composer.json` in https://github.com/drupalwxt/wxt-project with the new wxt release
+
+## Update Docker
+
+docker push drupalwxt/site-wxt:<tag>
+docker push drupalwxt/site-wxt:<tag>-nginx
