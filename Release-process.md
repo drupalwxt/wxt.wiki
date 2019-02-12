@@ -98,5 +98,5 @@ Ensure the changelog is up to date for this release.
 
 ## Update Docker
 
-docker push drupalwxt/site-wxt:<tag>
-docker push drupalwxt/site-wxt:<tag>-nginx
+1. docker push drupalwxt/site-wxt:<tag>
+2. docker push drupalwxt/site-wxt:<tag>-nginx
