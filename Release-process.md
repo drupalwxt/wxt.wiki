@@ -100,3 +100,7 @@ Ensure the changelog is up to date for this release.
 
 1. docker push drupalwxt/site-wxt:tag
 2. docker push drupalwxt/site-wxt:tag-nginx
+
+## Update Helm chart
+
+1. Update chart version to match release tag in https://github.com/drupalwxt/helm-drupalwxt
