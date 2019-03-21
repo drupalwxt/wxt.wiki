@@ -41,6 +41,7 @@ Ensure the changelog is up to date for this release.
 
 1. Run `composer install` inside the WxT project (make files will be auto updated)
 2. Revert the libraries section to the previous format and update version numbers if necessary
+3. Ensure that the `lightning` profile is in the libraries section
 
 ## Check composer.json and Drupal.org makefiles
 
