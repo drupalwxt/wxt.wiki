@@ -97,6 +97,10 @@ Ensure the changelog is up to date for this release.
 
 1. Update `composer.json` in https://github.com/drupalwxt/wxt-project with the new wxt release
 
+## Documentation Site
+
+1. Trigger a new CI build so latest json feed can be shown for https://drupalwxt.github.io
+
 ## Update Docker
 
 1. docker push drupalwxt/site-wxt:tag
