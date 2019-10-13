@@ -13,4 +13,7 @@ See the [full release documentation](https://github.com/drupalwxt/wxt/wiki/Relea
 - [ ] WxT released (https://github.com/drupalwxt/wxt/wiki/Release-process#release)
 - [ ] site-wxt updated
 - [ ] wxt-project updated
+- [ ] Docker images generated + push to docker hub
+- [ ] helm-drupal updated
+- [ ] terraform-kubernetes-drupalwxt updated
 ```
