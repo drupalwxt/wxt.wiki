@@ -16,4 +16,5 @@ See the [full release documentation](https://github.com/drupalwxt/wxt/wiki/Relea
 - [ ] Docker images generated + push to docker hub
 - [ ] helm-drupal updated
 - [ ] terraform-kubernetes-drupalwxt updated
+- [ ] terraform-containers-webapp-azure updated
 ```
