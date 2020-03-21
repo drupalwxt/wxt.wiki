@@ -17,4 +17,5 @@ See the [full release documentation](https://github.com/drupalwxt/wxt/wiki/Relea
 - [ ] helm-drupal updated
 - [ ] terraform-kubernetes-drupalwxt updated
 - [ ] terraform-containers-webapp-azure updated
+- [ ] trigger website rebuild to pull changelog
 ```
