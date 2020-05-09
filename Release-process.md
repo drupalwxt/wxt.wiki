@@ -81,8 +81,7 @@ Ensure the changelog is up to date for this release.
 
 1. https://www.drupal.org/node/add/project-release/2619112
 2. Select the tag
-3. Enter the version number (the semantic version number, not the Drupal.org version number) into the *Short description*
-4. Copy/paste the following blurb into the release notes:
+3. Copy/paste the following blurb into the release notes:
    ```
    <strong>CHANGELOG</strong>
 
