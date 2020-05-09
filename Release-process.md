@@ -113,3 +113,7 @@ Ensure the changelog is up to date for this release.
 ## Update Helm chart
 
 1. Update chart version to match release tag in https://github.com/drupalwxt/helm-drupalwxt
+
+## Update Terraform
+
+1. Update version to match release tag in https://github.com/drupalwxt/terraform-kubernetes-drupalwxt and https://github.com/drupalwxt/terraform-containers-webapp-azure
