@@ -102,8 +102,13 @@ Ensure the changelog is up to date for this release.
 
 ## Update Docker
 
-1. `docker push drupalwxt/site-wxt:MAJOR.FEATURE.SPRINT`
-2. `docker push drupalwxt/site-wxt:MAJOR.FEATURE.SPRINT-nginx`
+1. Find the hash for drupalwxt/site-wxt and replace it in below ($IMAGE_HASH).
+   `docker images`
+2. Tag the image: `docker tag $IMAGE_HASH drupalwxt/site-wxt:3.0.9`
+3. Push the image to docker.io: `docker push drupalwxt/site-wxt:MAJOR.FEATURE.SPRINT`
+4. Find the hash for site-wxt_nginx and replace it in below ($IMAGE_HASH).
+5. Tag the image: `docker tag $IMAGE_HASH drupalwxt/site-wxt:3.0.9-nginx`
+6. Push the image to docker.io: `docker push drupalwxt/site-wxt:MAJOR.FEATURE.SPRINT-nginx`
 
 ## Update Helm chart
 
