@@ -77,6 +77,12 @@ Ensure the changelog is up to date for this release.
 1. Run the `tarball.sh` script. It takes 1 parameter, which is the Drupal.org version number for the release
 2. Take the generated tarball and upload onto the Github.com release
 
+If you get `Cannot set version in info files because yaml-cli is not in your PATH.` when running the script. You will need to perform the following (with you composer/vendor/bin location):
+```
+composer global require grasmash/yaml-cli
+export PATH=$HOME/.config/composer/vendor/bin:$PATH
+```
+
 ### Drupal.org
 
 1. https://www.drupal.org/node/add/project-release/2619112
