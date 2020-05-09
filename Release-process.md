@@ -48,8 +48,8 @@ Ensure the changelog is up to date for this release.
 - Push to github.com and drupal.org repositories
 - Ensure Travis CI build passes
 - Ensure Drupal.org build passes
-  - Check last updated date on https://www.drupal.org/project/wxt/releases/8.x-2.x-dev
-  - If after 30mins to 1hr it has not updated, check https://www.drupal.org/project/wxt/releases (you'll have to find the 8.x-2.x-dev version) for a red box which will describe any error(s)
+  - Check last updated date on https://www.drupal.org/project/wxt/releases/8.x-3.x-dev
+  - If after 30mins to 1hr it has not updated, check https://www.drupal.org/project/wxt/releases (you'll have to find the 8.x-3.x-dev version) for a red box which will describe any error(s)
 
 ## Tag
 
