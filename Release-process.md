@@ -46,7 +46,7 @@ If the wxt dependent modules are updated, we need to reflect this in wxt `compos
 - Ensure that the `lightning` profile is in the libraries section
 - Push to github.com and drupal.org repositories any changes
 - Ensure Travis CI build passes
-- Bulds are broken on drupal.org, if this ever gets fixed we would need to ensure the Drupal.org build passes
+- **Bulds are broken on drupal.org, if this ever gets fixed we would need to:** Ensure the Drupal.org build passes
   - Check last updated date on https://www.drupal.org/project/wxt/releases/8.x-3.x-dev
   - If after 30mins to 1hr it has not updated, check https://www.drupal.org/project/wxt/releases (you'll have to find the 8.x-3.x-dev version) for a red box which will describe any error(s)
 
@@ -94,7 +94,7 @@ export PATH=$HOME/.config/composer/vendor/bin:$PATH
 ```
 
 ### Drupal.org
-These builds have been broken for awhile, this should probably be removed, unless they decide to fix d.o distribution builds.
+**These builds have been broken for awhile, this should probably be removed, unless they decide to fix d.o distribution builds.**
 
 1. https://www.drupal.org/node/add/project-release/2619112
 2. Select the tag
@@ -121,11 +121,12 @@ Trigger a new CI build so latest json feed can be shown for https://drupalwxt.gi
 ## Update Docker
 
 1. Find the hash for drupalwxt/site-wxt and replace it in below ($IMAGE_HASH).
-   `docker images`
-2. Tag the image: `docker tag $IMAGE_HASH drupalwxt/site-wxt:3.0.9`
+`docker images -q -f reference=drupalwxt/site-wxt`
+2. Tag the image: `docker tag $IMAGE_HASH drupalwxt/site-wxt:MAJOR.FEATURE.SPRINT`
 3. Push the image to docker.io: `docker push drupalwxt/site-wxt:MAJOR.FEATURE.SPRINT`
 4. Find the hash for site-wxt_nginx and replace it in below ($IMAGE_HASH).
-5. Tag the image: `docker tag $IMAGE_HASH drupalwxt/site-wxt:3.0.9-nginx`
+`docker images -q -f reference=site-wxt_nginx`
+5. Tag the image: `docker tag $IMAGE_HASH drupalwxt/site-wxt:MAJOR.FEATURE.SPRINT-nginx`
 6. Push the image to docker.io: `docker push drupalwxt/site-wxt:MAJOR.FEATURE.SPRINT-nginx`
 
 ## Update Helm chart
