@@ -1,3 +1,4 @@
+
 ## Select a version number
 
 WxT releases are numbered using a form of semantic versioning. More information can be found in https://github.com/drupalwxt/wxt/blob/8.x-2.x/VERSIONS.md.
@@ -12,7 +13,11 @@ Otherwise, increment the SPRINT number.
 
 Create an issue in the wxt project on GitHub.com for release tracking, title it "Release x.x.x" (where x.x.x is the selected version number). This issue should contain the checklist available at https://github.com/drupalwxt/wxt/wiki/Release-process-(issue-template) and any other related steps or information regarding preparing the release.
 
-## Review updated modules
+## Update changelog
+
+Ensure the changelog contains an entry for the release and is updated as issues and changes are resolved (in the next steps or when committing code/changes).
+
+## Review dependent wxt modules
 
 1. If necessary, tag [wxt_library](https://github.com/drupalwxt/wxt_library) and update [wxt](https://github.com/drupalwxt/wxt)'s `composer.json` file
 2. If necessary, tag [wxt_bootstrap](https://github.com/drupalwxt/wxt_bootstrap) and update [wxt](https://github.com/drupalwxt/wxt)'s `composer.json` file
@@ -29,25 +34,20 @@ Drupal.org does not currently support semantic versioning. Instead, the version 
 - `Y = FEATURE`
 - `ZZ = SPRINT` (two digits - add leading zero for < 10)
 
-## Update changelog
-
-Ensure the changelog is up to date for this release.
-
-## Verify
-
-- `git clone https://github.com/drupalwxt/wxt.git`
-- Confirm that it's using appropriate tags of [wxt_library](https://github.com/drupalwxt/wxt_library) + [wxt_bootstrap](https://github.com/drupalwxt/wxt_bootstrap) (`composer.json`)
-- `composer install`
 
 ## Verify drupal.org makefiles
 
-1. Run `composer install` inside the WxT project (make files will be auto updated)
-2. Revert the libraries section to the previous format and update version numbers if necessary
-3. Ensure that the `lightning` profile is in the libraries section
-
+4. 
 ## Check composer.json and Drupal.org makefiles
 
-- Push to github.com and drupal.org repositories
+If the wxt dependent modules are updated, we need to reflect this in wxt `composer.json`.
+
+- `git clone https://github.com/drupalwxt/wxt.git`
+- Confirm or update that it's using appropriate tags of [wxt_library](https://github.com/drupalwxt/wxt_library) + [wxt_bootstrap](https://github.com/drupalwxt/wxt_bootstrap) (`composer.json`)
+- Run `composer install` inside the WxT project (make files will be auto updated)
+- Revert the libraries section to the previous format and update version numbers if necessary
+- Ensure that the `lightning` profile is in the libraries section
+- Push to github.com and drupal.org repositories any changes
 - Ensure Travis CI build passes
 - Ensure Drupal.org build passes
   - Check last updated date on https://www.drupal.org/project/wxt/releases/8.x-3.x-dev
