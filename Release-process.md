@@ -76,10 +76,11 @@ If the wxt dependent modules are updated, we need to reflect this in wxt `compos
 
 ### GitHub.com
 
-1. https://github.com/drupalwxt/wxt/releases/new
-2. Select the tag
+1. https://github.com/drupalwxt/wxt/tags
+2. Click ... and select create release on the tag
 3. Enter the version number in the *release title*
 4. Copy the changelog entry for this release into the `release notes`
+5. Click publish release
 
 #### Generate tarball
 
