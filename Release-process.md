@@ -34,13 +34,9 @@ Drupal.org does not currently support semantic versioning. Instead, the version 
 - `Y = FEATURE`
 - `ZZ = SPRINT` (two digits - add leading zero for < 10)
 
-
-## Verify drupal.org makefiles
-
-4. 
 ## Check composer.json and Drupal.org makefiles
 
-If the wxt dependent modules are updated, we need to reflect this in wxt `composer.json`.
+If the wxt dependent modules are updated, we need to reflect this in wxt `composer.json` and the CHANGELOG.
 
 - `git clone https://github.com/drupalwxt/wxt.git`
 - Confirm or update that it's using appropriate tags of [wxt_library](https://github.com/drupalwxt/wxt_library) + [wxt_bootstrap](https://github.com/drupalwxt/wxt_bootstrap) (`composer.json`)
