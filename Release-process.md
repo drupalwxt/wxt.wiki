@@ -1,4 +1,5 @@
 
+
 ## Select a version number
 
 WxT releases are numbered using a form of semantic versioning. More information can be found in https://github.com/drupalwxt/wxt/blob/8.x-2.x/VERSIONS.md.
@@ -48,6 +49,14 @@ If the wxt dependent modules are updated, we need to reflect this in wxt `compos
 - Ensure Drupal.org build passes
   - Check last updated date on https://www.drupal.org/project/wxt/releases/8.x-3.x-dev
   - If after 30mins to 1hr it has not updated, check https://www.drupal.org/project/wxt/releases (you'll have to find the 8.x-3.x-dev version) for a red box which will describe any error(s)
+
+## Build site-wxt
+- `git clone https://github.com/drupalwxt/site-wxt.git`
+- `cd site-wxt`
+- `make clean_site`
+- Verify the build works
+- Commit the lock file
+- Ensure Travis CI build passes
 
 ## Tag
 
