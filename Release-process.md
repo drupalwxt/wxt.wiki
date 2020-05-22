@@ -60,7 +60,7 @@ If the wxt dependent modules are updated, we need to reflect this in wxt `compos
 
 **NOTE: In practice the lock file may need to be committed a few times prior to the full release. If there is any issues or changes required. However, it is good practice to have the release number included in your commits. Even if it is just in preparation for the release. This way we can later build with composer the specific version and it's dependencies.**
 
-## Tag
+## Tag WxT
 
 ### GitHub.com
 
