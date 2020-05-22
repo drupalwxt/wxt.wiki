@@ -1,4 +1,4 @@
-Each release will have an issue created on GitHub.com and contain the checklist available at https://github.com/drupalwxt/wxt/wiki/Release-process-(issue-template).
+Create an issue on GitHub.com, titles Release x.x.x (where x.x.x is the selected version number). This issue should contain the checklist available at https://github.com/drupalwxt/wxt/wiki/Release-process-(issue-template).
 
 ## Review updated modules
 
