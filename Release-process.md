@@ -10,7 +10,7 @@ Otherwise, increment the SPRINT number.
 
 ## Create an issue on GitHub.com
 
-Create an issue on GitHub.com for release tracking, title it "Release x.x.x" (where x.x.x is the selected version number). This issue should contain the checklist available at https://github.com/drupalwxt/wxt/wiki/Release-process-(issue-template) and any other related steps or information regarding preparing the release.
+Create an issue in the wxt project on GitHub.com for release tracking, title it "Release x.x.x" (where x.x.x is the selected version number). This issue should contain the checklist available at https://github.com/drupalwxt/wxt/wiki/Release-process-(issue-template) and any other related steps or information regarding preparing the release.
 
 ## Review updated modules
 
