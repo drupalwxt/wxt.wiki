@@ -109,10 +109,6 @@ These builds have been broken for awhile, this should probably be removed, unles
 
 1. Update `composer.json` in https://github.com/drupalwxt/wxt-project with the new wxt release
 
-## Documentation Site
-
-1. Trigger a new CI build so latest json feed can be shown for https://drupalwxt.github.io
-
 ## Update Docker
 
 1. Find the hash for drupalwxt/site-wxt and replace it in below ($IMAGE_HASH).
