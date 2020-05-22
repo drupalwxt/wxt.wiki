@@ -46,7 +46,7 @@ If the wxt dependent modules are updated, we need to reflect this in wxt `compos
 - Ensure that the `lightning` profile is in the libraries section
 - Push to github.com and drupal.org repositories any changes
 - Ensure Travis CI build passes
-- Ensure Drupal.org build passes
+- Bulds are broken on drupal.org, if this ever gets fixed we would need to ensure the Drupal.org build passes
   - Check last updated date on https://www.drupal.org/project/wxt/releases/8.x-3.x-dev
   - If after 30mins to 1hr it has not updated, check https://www.drupal.org/project/wxt/releases (you'll have to find the 8.x-3.x-dev version) for a red box which will describe any error(s)
 
