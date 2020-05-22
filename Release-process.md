@@ -55,10 +55,10 @@ If the wxt dependent modules are updated, we need to reflect this in wxt `compos
 - `cd site-wxt`
 - `make clean_site`
 - Verify the build works
-- Commit the lock file (ideally with the release number)
 - Ensure Travis CI build passes
+- Commit the lock file (ideally with the release number after tagging wxt)
 
-**NOTE: In practice the lock file may need to be committed a few times prior to the full release. If there is any issues or changes required. However, it is good practice to have the release number included in your commits. Even if it is just in preparation for the release. This way we can later build with composer the specific version and it's dependencies.**
+**NOTE: In practice the lock file may need to be committed a few times prior to the full release. If there is any issues or changes required. However, it is good practice to have the release number you are working on included if you commit the lock file. Even if it is just in preparation for the release. This way we can later build with composer the specific version and it's dependencies.**
 
 ## Tag WxT
 
