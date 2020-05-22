@@ -1,15 +1,4 @@
-Create an issue on GitHub.com, titles Release x.x.x (where x.x.x is the selected version number). This issue should contain the checklist available at https://github.com/drupalwxt/wxt/wiki/Release-process-(issue-template).
-
-## Review updated modules
-
-1. If necessary, tag [wxt_library](https://github.com/drupalwxt/wxt_library) and update [wxt](https://github.com/drupalwxt/wxt)'s `composer.json` file
-2. If necessary, tag [wxt_bootstrap](https://github.com/drupalwxt/wxt_bootstrap) and update [wxt](https://github.com/drupalwxt/wxt)'s `composer.json` file
-
-All projects must also be released on drupal.org.
-
-**NOTE: Changes to `composer.json` file (specifically dev dependencies and repositories) should be mentioned in the CHANGELOG.**
-
-## Select version number
+## Select a version number
 
 WxT releases are numbered using a form of semantic versioning. More information can be found in https://github.com/drupalwxt/wxt/blob/8.x-2.x/VERSIONS.md.
 
@@ -18,6 +7,19 @@ WxT releases are numbered using a form of semantic versioning. More information 
 In general, when preparing a release: increment the FEATURE when Drupal Core has a major release (ie. 8.5.x to 8.6.x) or Lightning's FEATURE number increments.
 
 Otherwise, increment the SPRINT number.
+
+## Create an issue on GitHub.com
+
+Create an issue on GitHub.com for release tracking, title it "Release x.x.x" (where x.x.x is the selected version number). This issue should contain the checklist available at https://github.com/drupalwxt/wxt/wiki/Release-process-(issue-template) and any other related steps or information regarding preparing the release.
+
+## Review updated modules
+
+1. If necessary, tag [wxt_library](https://github.com/drupalwxt/wxt_library) and update [wxt](https://github.com/drupalwxt/wxt)'s `composer.json` file
+2. If necessary, tag [wxt_bootstrap](https://github.com/drupalwxt/wxt_bootstrap) and update [wxt](https://github.com/drupalwxt/wxt)'s `composer.json` file
+
+All projects must be released on drupal.org (and github).
+
+**NOTE: Changes to `composer.json` file (specifically dev dependencies and repositories) should be mentioned in the CHANGELOG.**
 
 ### Drupal.org version
 
