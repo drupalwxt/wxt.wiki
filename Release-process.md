@@ -7,7 +7,7 @@ Create an issue on GitHub.com, titles Release x.x.x (where x.x.x is the selected
 
 All projects must also be released on drupal.org.
 
-**NOTE: Note any required changes to `composer.json` file (specifically dev dependencies and repositories).**
+**NOTE: Changes to `composer.json` file (specifically dev dependencies and repositories) should be mentioned in the CHANGELOG.**
 
 ## Select version number
 
