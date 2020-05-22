@@ -85,7 +85,7 @@ If the wxt dependent modules are updated, we need to reflect this in wxt `compos
 #### Generate tarball
 
 1. Run the `tarball.sh` script. It takes 1 parameter, which is the Drupal.org version number for the release. i.e.: `./tarball.sh 3.011`
-2. Take the generated tarball and upload onto the Github.com release
+2. Take the generated tarball and upload onto the Github.com release (by editing your github.com tag and adding an asset)
 
 If you get `Cannot set version in info files because yaml-cli is not in your PATH.` when running the script. You will need to perform the following (with you composer/vendor/bin location):
 ```
@@ -94,6 +94,7 @@ export PATH=$HOME/.config/composer/vendor/bin:$PATH
 ```
 
 ### Drupal.org
+These builds have been broken for awhile, this should probably be removed, unless they decide to fix d.o distribution builds.
 
 1. https://www.drupal.org/node/add/project-release/2619112
 2. Select the tag
