@@ -55,8 +55,10 @@ If the wxt dependent modules are updated, we need to reflect this in wxt `compos
 - `cd site-wxt`
 - `make clean_site`
 - Verify the build works
-- Commit the lock file
+- Commit the lock file (ideally with the release number)
 - Ensure Travis CI build passes
+
+**NOTE: In practice the lock file may need to be committed a few times prior to the full release. If there is any issues or changes required. However, it is good practice to have the release number included in your commits. Even if it is just in preparation for the release. This way we can later build with composer the specific version and it's dependencies.**
 
 ## Tag
 
@@ -100,10 +102,6 @@ export PATH=$HOME/.config/composer/vendor/bin:$PATH
 
    See the <a href="https://github.com/drupalwxt/wxt/blob/8.x-2.x/CHANGELOG.md">changelog.md</a> file.
    ```
-
-## Update site-wxt
-
-1. Commit your `composer.lock` file to https://github.com/drupalwxt/site-wxt
 
 ## Update wxt-project
 
