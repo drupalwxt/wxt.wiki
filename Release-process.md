@@ -1,5 +1,3 @@
-
-
 ## Select a version number
 
 WxT releases are numbered using a form of semantic versioning. More information can be found in https://github.com/drupalwxt/wxt/blob/8.x-2.x/VERSIONS.md.
@@ -20,6 +18,7 @@ Ensure the changelog contains an entry for the release and is updated as issues 
 
 ## Review dependent wxt modules
 
+1. Review contrib modules in composer.json (or in a site install; extend->update) and update as necessary.
 1. If necessary, tag [wxt_library](https://github.com/drupalwxt/wxt_library) and update [wxt](https://github.com/drupalwxt/wxt)'s `composer.json` file
 2. If necessary, tag [wxt_bootstrap](https://github.com/drupalwxt/wxt_bootstrap) and update [wxt](https://github.com/drupalwxt/wxt)'s `composer.json` file
 
