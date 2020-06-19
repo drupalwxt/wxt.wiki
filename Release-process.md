@@ -114,6 +114,7 @@ Trigger a new CI build so latest json feed can be shown for https://drupalwxt.gi
 
 1. Go here: https://travis-ci.org/github/drupalwxt/website
 2. Click “restart build”
+3. After it completes, check the release is in http://drupalwxt.github.io/wxt/d8/releases/
 
 ## Update Docker
 
