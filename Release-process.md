@@ -107,6 +107,7 @@ export PATH=$HOME/.config/composer/vendor/bin:$PATH
 ## Update wxt-project
 
 1. Update `composer.json` in https://github.com/drupalwxt/wxt-project with the new wxt release
+2. Tag the wet-project repository with the release number (`MAJOR.FEATURE.SPRINT`)
 
 ## Documentation Site
 
