@@ -5,7 +5,7 @@ See the [full release documentation](https://github.com/drupalwxt/wxt/wiki/Relea
 
 - [ ] All related projects (wxt_library and wxt_bootstrap) tagged and released on GitHub.com and Drupal.org
 - [ ] Version number selected
-- [ ] Changelog updated
+- [ ] CHANGELOG.md updated
 - [ ] composer.json + drupal.org makefiles updated
 - [ ] CI and Drupal.org builds pass
 - [ ] Releases tagged and pushed to GitHub.com and Drupal.org
