@@ -81,7 +81,7 @@ If the wxt dependent modules are updated, we need to reflect this in wxt `compos
 4. Copy the changelog entry for this release into the `release notes`
 5. Click publish release
 
-#### Generate tarball
+#### Generate tarball (automated)
 
 1. Run the `tarball.sh` script. It takes 1 parameter, which is the Drupal.org version number for the release. i.e.: `./tarball.sh 3.011`
 2. Take the generated tarball and upload onto the Github.com release (by editing your github.com tag and adding an asset)
@@ -104,20 +104,20 @@ export PATH=$HOME/.config/composer/vendor/bin:$PATH
    See the <a href="https://github.com/drupalwxt/wxt/blob/8.x-2.x/CHANGELOG.md">changelog.md</a> file.
    ```
 
-## Update wxt-project
+## Update wxt-project (automated)
 
 1. Update `composer.json` in https://github.com/drupalwxt/wxt-project with the new wxt release
 2. Tag the wet-project repository with the release number (`MAJOR.FEATURE.SPRINT`)
 
 ## Documentation Site
 
-Trigger a new CI build so latest json feed can be shown for https://drupalwxt.github.io
+Trigger a new CI build so latest json feed can be shown for https://drupalwxt.github.io (automated)
 
 1. Go here: https://travis-ci.org/github/drupalwxt/website
 2. Click “restart build”
 3. After it completes, check the release is in http://drupalwxt.github.io/wxt/d8/releases/
 
-## Update Docker
+## Update Docker (automated)
 
 1. Find the hash for drupalwxt/site-wxt and replace it in below ($IMAGE_HASH).
 `docker images -q -f reference=drupalwxt/site-wxt`
@@ -128,10 +128,10 @@ Trigger a new CI build so latest json feed can be shown for https://drupalwxt.gi
 5. Tag the image: `docker tag $IMAGE_HASH drupalwxt/site-wxt:MAJOR.FEATURE.SPRINT-nginx`
 6. Push the image to docker.io: `docker push drupalwxt/site-wxt:MAJOR.FEATURE.SPRINT-nginx`
 
-## Update Helm chart
+## Update Helm chart (automated)
 
 1. Update chart version to match release tag in https://github.com/drupalwxt/helm-drupalwxt
 
-## Update Terraform
+## Update Terraform (automated)
 
 1. Update version to match release tag in https://github.com/drupalwxt/terraform-kubernetes-drupalwxt and https://github.com/drupalwxt/terraform-containers-webapp-azure
