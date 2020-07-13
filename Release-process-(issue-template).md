@@ -9,13 +9,6 @@ See the [full release documentation](https://github.com/drupalwxt/wxt/wiki/Relea
 - [ ] composer.json + drupal.org makefiles updated
 - [ ] CI and Drupal.org builds pass
 - [ ] Releases tagged and pushed to GitHub.com and Drupal.org
-- [ ] Tarball for GitHub.com generated
-- [ ] WxT released (https://github.com/drupalwxt/wxt/wiki/Release-process#release)
-- [ ] site-wxt updated
-- [ ] wxt-project updated
-- [ ] Docker images generated + push to docker hub
-- [ ] helm-drupal updated
-- [ ] terraform-kubernetes-drupalwxt updated
-- [ ] terraform-containers-webapp-azure updated
-- [ ] trigger website rebuild to pull changelog
+- [ ] WxT released on D.O (https://github.com/drupalwxt/wxt/wiki/Release-process#release)
+- [ ] Add changelog information to published tag
 ```
