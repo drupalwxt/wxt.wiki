@@ -49,7 +49,7 @@ If the wxt dependent modules are updated, we need to reflect this in wxt `compos
   - Check last updated date on https://www.drupal.org/project/wxt/releases/8.x-3.x-dev
   - If after 30mins to 1hr it has not updated, check https://www.drupal.org/project/wxt/releases (you'll have to find the 8.x-3.x-dev version) for a red box which will describe any error(s)
 
-## Build site-wxt
+## Build site-wxt (automated)
 - `git clone https://github.com/drupalwxt/site-wxt.git`
 - `cd site-wxt`
 - `make clean_site`
