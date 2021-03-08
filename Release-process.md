@@ -37,7 +37,7 @@ Drupal.org does not currently support semantic versioning. Instead, the version 
 ## Check composer.json and Drupal.org makefiles
 
 If the wxt dependent modules are updated, we need to reflect this in wxt `composer.json` and the CHANGELOG.
-
+**Is this section still needed for the 4.x+ versions (TODO: review)? Because it doesn't update the drush make files anymore.**
 - `git clone https://github.com/drupalwxt/wxt.git`
 - Confirm or update that it's using appropriate tags of [wxt_library](https://github.com/drupalwxt/wxt_library) + [wxt_bootstrap](https://github.com/drupalwxt/wxt_bootstrap) (`composer.json`)
 - Run `composer install` inside the WxT project (make files will be auto updated)
