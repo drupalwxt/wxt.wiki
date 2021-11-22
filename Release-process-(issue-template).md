@@ -11,4 +11,5 @@ See the [full release documentation](https://github.com/drupalwxt/wxt/wiki/Relea
 - [ ] Releases tagged and pushed to GitHub.com and Drupal.org
 - [ ] WxT released on Drupal.org (https://github.com/drupalwxt/wxt/wiki/Release-process#release)
 - [ ] Add changelog information to published tag once CI is done
+- [ ] Run version.sh for hook_updates and wxt contrib
 ```
