@@ -7,9 +7,10 @@ See the [full release documentation](https://github.com/drupalwxt/wxt/wiki/Relea
 - [ ] Version number selected
 - [ ] CHANGELOG.md updated
 - [ ] composer.json updated
+- [ ] Run version.sh for hook_updates and wxt contrib
 - [ ] CI build passes
 - [ ] Releases tagged and pushed to GitHub.com and Drupal.org
 - [ ] WxT released on Drupal.org (https://github.com/drupalwxt/wxt/wiki/Release-process#release)
 - [ ] Add changelog information to published tag once CI is done
-- [ ] Run version.sh for hook_updates and wxt contrib
+
 ```
